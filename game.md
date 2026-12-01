@@ -17,7 +17,7 @@
 * ***Pokemon*** (black & white, legends: Arceus, relict)
 * Mouthwashing
 * Deadplate, married in red, DDLC
-* Touchstarved, When stars collide, Our life (both 1&2), Lost in limbo, Cupid's kiss, Broken colors, The kid at the back, Chromatic agape
+* Touchstarved, When stars collide, ***Our life*** (N&F, B&A), Lost in limbo, Cupid's kiss, Broken colors, The kid at the back, Chromatic agape
 * Yttd
 * Project eden's garden
 * Course of temptation (minors <ins>**IWC**</ins> for this)
