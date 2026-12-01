@@ -3,7 +3,7 @@
 * Danganronpa: Hinakoma, Kamukoma
 * WHA: Orufrey
 * HSR: Phainaxa, Flamenaxa, Mynaxa, Myphainaxa/Phaideinaxa, Ahavili, Sunaxa
-* Pokemon: ***NVolo/VoloN***
+* Pokemon: NVolo/VoloN
 * OnS: Yuumika
 * PJEG: Kaimon
 * Mononoke: Asakame, Kusuriuri Ri x Kusuriuri Kon
