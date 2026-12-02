@@ -53,7 +53,7 @@
   </br>
 
   
-  $\color{#D6BF97}{\textsf{INFJ LEVF 5w4 sx/so 592 phleg-mel IEI}}$
+  $\color{#D6BF97}{\textsf{5w4 sp/sx 592 phleg-mel}}$
 </details>
 </div>
 
