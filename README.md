@@ -53,7 +53,7 @@
   </br>
 
   
-  $\color{#D6BF97}{\textsf{LVEF 5w4 sp/so 592 phleg-mel}}$
+  $\color{#D6BF97}{\textsf{LVEF 5w4 sp/so 512 phleg-mel}}$
 </details>
 </div>
 
