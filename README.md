@@ -4,7 +4,7 @@
 (Best viewed in dark mode)
 </p>
 <p align="center">
-(All graphics here are made by me, <a href="https://www.tumblr.com/isamiis?source=share">PSD</a> by isamiis on Tumblr)
+(All graphics here are made by me, <a href="https://www.tumblr.com/isamiis/820870532687970304/just-peachy-a-blue-pink-and-orange-psd-feel?source=share">PSD</a> by isamiis on Tumblr)
 </p>
 
 <p align="center">
