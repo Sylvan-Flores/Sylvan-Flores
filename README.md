@@ -4,7 +4,7 @@
 (Best viewed in dark mode)
 </p>
 <p align="center">
-(All graphics here are made by me)
+(All graphics here are made by me, <a href="https://www.tumblr.com/isamiis?source=share">PSD</a> by isamiis on Tumblr)
 </p>
 
 <p align="center">
