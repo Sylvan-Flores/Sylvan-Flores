@@ -36,7 +36,7 @@
   </br>
   $\color{#FAE7DA}{\textsf{ ⿻   ೀ 19 y.o ꒰ᐢ. .ᐢ꒱   ♬  ꒱}}$
   </br>
-  $\color{#FAE7DA}{\textsf{ֺּׅ𓏽⑅ Taken ༉‧₊˚.}}$
+  $\color{#FAE7DA}{\textsf{ֺּׅ𓏽⑅ Rui kinnie ༉‧₊˚.}}$
   </br>
   <img src="https://i.ibb.co/G4tCqp3n/ext-1fac190da80cc6b66b7cf2963ba39d5b-ezgif-com-crop.png" title="Abroromantic" alt="Abroromantic flag" style="width: 35px; height: auto;">&nbsp&nbsp
 <img src="https://i.ibb.co/Kx8PyrsM/ezgif-cropped.png" title="Aceflux" alt="Aceflux flag" style="width: 35px; height: auto;">
