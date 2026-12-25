@@ -43,7 +43,7 @@
   </br>
 
   
-  $\color{#FAE7DA}{\textsf{5w4 sp/so 512 phleg-mel}}$
+  $\color{#FAE7DA}{\textsf{INTJ 5w4 sp/so 512 phleg-mel}}$
 </details>
 </div>
 
