@@ -7,6 +7,7 @@
 * OnS: Yuumika
 * PJEG: Kaimon
 * Mononoke: Asakame, Kusuriuri Ri x Kusuriuri Kon
+* PJSK: ***Tsukarui/Ruikasa***
 
 ***
 
